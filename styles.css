@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif; /* Might not be Roboto text, but text type probably doesn't really matter */
+}
+
+ul {
+    display: flex;
+}
+
+li {
+    list-style-type: none;
+}
+
+.row {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+/* NAVIGATION CODE */
+
+/* nav {
+    display: flex;
+} */
+
+.navigation__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* #navigation-bar {
+
+} */
+
+.treact__logo {
+    position: relative;
+    width: 100px;
+    height: 100px;
+}
+
+.navigation__treact--logo {
+    display: flex;
+    align-items: center;
+}
+
+.treact__logo--text {
+    font-weight: bold;
+    font-size: 40px;
+    margin-left: 16px;
+}
+
+.nav__link {
+    font-weight: bold;
+    text-decoration: none;
+    margin: 12px 28px;
+    color: black;
+}
+
+.nav__link--button {
+    background-color: #7342d6;
+    padding: 12px 40px;
+    border-radius: 30px;
+    color: white;
+
+}
+
+.login__left--margin {
+    margin-left: 64px;
+}
+
+/* FIGURE BODY */
+
+.paragraph__image--container {
+    display: flex;
+}
+
