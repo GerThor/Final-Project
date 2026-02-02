@@ -507,7 +507,7 @@ header .row {
     margin: 16px;
     border: 1px solid gray;
     border-radius: 8px;
-    
+    width: calc(100% / 3);
 }
 
 .card__price--header,
@@ -532,29 +532,30 @@ header .row {
 /* } */
 
 .price__header--type {
+    font-size: 18px;
     font-weight: 700;
     padding: 8px 0;
+    padding-top: 24px;
+    letter-spacing: 0.025em;
 }
 
 .price__number {
-    font-size: 40px;
+    font-size: 48px;
     font-weight: 900;
     padding: 8px 0;
 }
 
 .price__monthly {
     font-weight: 700;
+    letter-spacing: 1.6px;
     padding: 8px 0;
+    padding-bottom: 24px;
     opacity: 0.5;
 }
 
 /* Self Comments: Something off with Card Sizing */
 
-.card__description--container{
-    /* display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center; */
+.card__description--container {
     border: 1px solid gray;
     border-left: none;
     border-right: none;
@@ -563,7 +564,7 @@ header .row {
 .card__description--feature {
     font-weight: 500;
     opacity: 0.5;
-    padding: 12px 108px;
+    margin: 12px 0px;
 }
 
 .card__description--feature:last-child {
@@ -577,7 +578,7 @@ header .row {
 }
 
 .card__business {
-    background-color: rgb(80, 80, 247);
+    background-color: rgb(99, 99, 253);
 }
 
 .card__business--text-color {
@@ -593,15 +594,268 @@ header .row {
 }
 
 .pricing__button--enterprise {
-    background: linear-gradient(to right, red, red 50%); /*half opacity background color */
+    background-color: red;
     color:white;
     margin: 24px;
     padding: 14px 54px;
 }
 
 .pricing__button--personal {
-    background-color: green; /*half opacity background color */
+    background-color: green; /*use linear gradient if trying for half opacity background color */
     color:white;
     margin: 24px;
     padding: 14px 54px;
 }
+
+/* TESTIMONIAL SECTION */
+
+#testimonials .row {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+#testimonials .image__container {
+    width: 50;
+    margin-right: 64px;
+}
+
+#testimonals .text__container {
+    width: 50%;
+}
+
+
+#testimonials .section__paragraph {
+    opacity: 0.4;
+    max-width: 576px;
+    margin-bottom: 32px;
+}
+
+.star__ratings {
+    color: #fabf2a;
+}
+
+.star__ratings--review {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 24px 0;
+    opacity: 0.6;
+}
+
+.star__ratings--description {
+    max-width: 576px;
+    margin-bottom: 32px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    opacity: 0.7;
+
+}
+
+.review__user--container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.profile__wrapper {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile__picture {
+    width: 80px;
+    height: 80px;
+}
+
+.profile__description {
+    margin-left: 16px;
+}
+
+.profile__name {
+    font-size: 20px;
+    padding-bottom: 2px;
+}
+
+.profile__job--title {
+    opacity: 0.5;
+    padding-top: 2px;
+}
+
+.review__navigation--arrows {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.button__arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    background-color: rgb(230, 230, 230);
+    border-radius: 50%;
+    border: none;
+    margin: 8px;
+    font-size: 24px;
+}
+
+/* START SECTION */
+
+.start__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6415ff;
+    padding: 96px 0;
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 80px;
+}
+
+.start__text--buttons-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+.start__text {
+    color: white;
+    font-weight: 600;
+    font-size: 32px;
+    padding-right: 128px;
+}
+
+.start__buttons {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 50%;
+}
+
+.start__button {
+    border-radius: 500px;
+    font-weight: 700;
+    color: white;
+    font-size: 14px;
+    padding: 20px 40px;
+}
+
+.button__get-started {
+    background-color: #f56565;
+    border: none;
+    margin-right: 32px;
+}
+
+.button__contact-us {
+    background-color: #6415ff;
+    border: 1px solid white;
+}
+
+
+/* FOOTER SECTION */
+
+footer {
+    background-color: #6415ff;
+}
+
+.footer__columns {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    padding-top: 80px;
+}
+
+.footer__column {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.footer__column--title {
+    font-size: 18px;
+    font-weight: 800;
+    padding: 16px 0;
+}
+
+.footer__column a {
+    padding: 10px 0;
+}
+
+
+
+
+
+
+.footer__divider {
+    margin: 48px 0;
+    width: 100%;
+    height: 1px;
+    background-color: grey;
+    opacity: 0.3;
+}
+
+.footer__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 80px;
+
+}
+
+.footer__logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer__logo--treact {
+    height: 40px;
+    width: 40px;
+}
+
+.footer__logo--header {
+    color: white;
+    margin-left: 8px;
+}
+
+.footer__copyright__text {
+    color: white;
+    opacity: 0.8;
+}
+
+.footer__socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer__brand--wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30px;
+    width: 30px;
+    background-color: white;
+    border-radius: 50%;
+    margin: 0 8px;
+}
+
+.footer__brand {
+    scale: 0.7;
+    opacity: 0.7;
+}
+
